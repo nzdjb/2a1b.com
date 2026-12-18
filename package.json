@@ -7,7 +7,7 @@
   "license": "UNLICENSED",
   "private": true,
   "devDependencies": {
-    "@nzdjb/static-site-generator": "^0.13.56"
+    "@nzdjb/static-site-generator": "^0.13.57"
   },
   "packageManager": "yarn@4.10.3"
 }

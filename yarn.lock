@@ -23,13 +23,13 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@nzdjb/2a1b.com@workspace:."
   dependencies:
-    "@nzdjb/static-site-generator": "npm:^0.13.57"
+    "@nzdjb/static-site-generator": "npm:^0.13.58"
   languageName: unknown
   linkType: soft
 
-"@nzdjb/static-site-generator@npm:^0.13.57":
-  version: 0.13.57
-  resolution: "@nzdjb/static-site-generator@npm:0.13.57"
+"@nzdjb/static-site-generator@npm:^0.13.58":
+  version: 0.13.58
+  resolution: "@nzdjb/static-site-generator@npm:0.13.58"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     es-main: "npm:^1.3.0"
@@ -41,7 +41,7 @@ __metadata:
     ts-command-line-args: "npm:^2.4.2"
   bin:
     static-site-generator: dist/src/index.js
-  checksum: 10c0/6b63f6cf130e7770041859ed1aaf300fec5634c1dd79d9d22cf417bdc9b9747c091d4fe0dcc1ed0050e2d75c13ed67fd5214137e7693cce9d3e0fb6d28f22e4d
+  checksum: 10c0/5ba9c1bbe87442578a20561c7b4077d6817b20bd99964a5eb82cdfe70149f7432c9a551fc746ffaa941c21efff08701c5ae97c14a9ad961db761b141cf8af4f2
   languageName: node
   linkType: hard
 
